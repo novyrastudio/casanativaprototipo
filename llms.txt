@@ -1,0 +1,16 @@
+# Casa Nativa
+
+> Curadoria imobiliária de casas, apartamentos e coberturas para comprar ou alugar, com imóveis em Brasília, Curitiba, Itacaré, Rio de Janeiro, São Paulo. (Protótipo demonstrativo: marca, imóveis e contatos são fictícios.)
+
+## Principais páginas
+- [Imóveis](https://www.casanativa.exemplo/imoveis.html): catálogo com filtros por finalidade, tipo, cidade, bairro, preço, quartos, suítes, vagas e área.
+- [Sobre](https://www.casanativa.exemplo/sobre.html): quem somos e como trabalhamos.
+- [Anunciar](https://www.casanativa.exemplo/anunciar.html): proprietários que desejam vender ou alugar.
+- [Contato](https://www.casanativa.exemplo/contato.html): formulário, WhatsApp e agendamento de visitas.
+
+## Imóveis
+- [Casa Mata Atlântica (CN-101)](https://www.casanativa.exemplo/imovel/casa-mata-atlantica.html): Casa à venda em Praia da Concha, Itacaré/BA, 328 m², 4 quartos, R$ 3.850.000.
+- [Casa do Lago (CN-102)](https://www.casanativa.exemplo/imovel/casa-do-lago.html): Casa à venda em Lago Sul, Brasília/DF, 410 m², 5 quartos, R$ 4.720.000.
+- [Cobertura Luz (CN-103)](https://www.casanativa.exemplo/imovel/cobertura-luz.html): Cobertura à venda em Leblon, Rio de Janeiro/RJ, 265 m², 4 quartos, R$ 5.680.000.
+- [Apartamento Horizonte (CN-104)](https://www.casanativa.exemplo/imovel/apartamento-horizonte.html): Apartamento para alugar em Jardins, São Paulo/SP, 186 m², 3 quartos, R$ 18.500 /mês.
+- [Casa Pátio (CN-105)](https://www.casanativa.exemplo/imovel/casa-patio.html): Casa para alugar em Santa Felicidade, Curitiba/PR, 274 m², 3 quartos, R$ 14.800 /mês.

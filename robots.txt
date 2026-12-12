@@ -1,0 +1,7 @@
+# PROTÓTIPO: as páginas pedem aos buscadores que não indexem (noindex). Ao publicar, defina demonstracao: false em config.js e rode o gerador.
+User-agent: *
+Allow: /
+Disallow: /admin.html
+Disallow: /imovel.html
+
+Sitemap: https://www.casanativa.exemplo/sitemap.xml
